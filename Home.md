@@ -19,12 +19,14 @@ Para este trabajo se ha utilizado el lenguaje de programación R que permite ide
 
 A continuación describimos los ficheros utilizados para el siguiente trabajo.
 
-1. `README.md`	
-1. `heart_disease_analysis.rmd`	 
-1. `prac2.html`
+1. `heart.csv`
+1. `heartClean.csv`
+1. `test`
+1. `heart_disease_analysis.html`
+1. `heart_disease_analysis.Rmd`
+1. `README.mdl`
 
-
-Por último, en el archivo  `Limpieza_validacion.pdf` se contestan las preguntas planteadas en el enunciado de la práctica.
+Por último, en el archivo  `heart_disease_analysis.pdf` se contestan las preguntas planteadas en el enunciado de la práctica.
 
 Licencia para el contenido de este trabajo.
 [ Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/)
